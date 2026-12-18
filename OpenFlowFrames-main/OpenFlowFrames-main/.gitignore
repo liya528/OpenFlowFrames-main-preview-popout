@@ -1,3 +1,5 @@
+Add packages and env to gitignore
+
 # Python
 __pycache__/
 *.pyc
