@@ -10,3 +10,7 @@ dist/
 # Local planning notes & AI agent files
 plan.md
 .claude/
+
+packages/
+node_modules/
+.env
