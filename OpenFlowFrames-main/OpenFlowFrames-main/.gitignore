@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# PyInstaller portable build output
+pybuild/
+dist/
+
+# Local planning notes & AI agent files
+plan.md
+.claude/
